@@ -1,0 +1,11 @@
+streamlit==1.51.0
+streamlit-lottie==0.0.5
+mysql-connector-python==9.5.0
+numpy==2.3.1
+pillow==11.3.0
+scikit-image
+requests==2.32.4
+pyrebase4
+bcrypt
+onnxruntime
+opencv-python
